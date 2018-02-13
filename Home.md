@@ -69,6 +69,10 @@ multiple images.  So I'm being flexible.
    Shaper Origin allows for *blue* guide lines to be added to the SVG, to help register the tool or provide 
    information about the cut.  Notionally simple, it is unclear what sorts of *guide* information would be useful.
 
+* Guide text annotations
+   Apparently the Shaper Origin does not support any attributes to specify depth of cut - for example for pocket cuts.
+   Add blue test annotations on pocket faces to indicate the desired depth.
+
 * Automatic inset
    In certain videos, it is recommended that some operations be done at slightly reduced (or increased) 
    dimensions, and then the Origin allows for small increments to be added.  So an option could be provided
