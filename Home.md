@@ -32,34 +32,36 @@ This is a small fix to the v1.0.0 release.  The earlier release is available dir
 
 **This version is close to being complete.**  The SU API is difficult to use, and operations that should be simple such as copying and transforming a face can be complicated or behave unpredictably.  Currently some of these capabilities are failing with certain tests.  None of this code is currently at github.
 
-   * Support for pocket cuts
+* Support for pocket cuts
+
    Given a face with inset faces (pockets) the plugin will generate the appropriate inset areas in SVG in *gray* 
    fill as required by the Shaper Origin.  Attributes will be attached to the SVG with the calculated depth.
 
-   * Identification of related faces
+* Identification of related faces
+
    When a pocket cut, such as a slot for a shelf, completely separates a face into disjoint faces, outputing
    these as disjoint faces is incorrect.  Logic is added to identify the connected co-planar faces and emit them,
    as well as the slots and pockets as a group.
 
-   * Generated profiles are generated as faces instead of simple closed paths.  
+* Generated profiles are generated as faces instead of simple closed paths. 
+ 
    This allows small edits to be more easily made to the generated profiles.  In some cases, a face might not 
    represent the required cutting path because of the nature of fabrication.  Rather than artificially changing
    the 3d model, or using an external tool to modify the SVG, these small changes could be made on the face 
    profiles.
 
-   * A settings panel
-   * * Layout width 
-   * * Layout Offset
-   * * Cutter depth
-   * * Pocket Depth (max)
-   * * Output mode Single/Multiple file 
+* A settings panel
+  * Layout width 
+  * Layout Offset
+  * Cutter depth
+  * Pocket Depth (max)
+  * Output mode Single/Multiple file 
 
-   * Model unit detection, MM, CM, INCHES...
-   
-   I haven't used the Shaper Origin at all yet - I've only had it a week and my basement is 40 &deg; F.  So I'm 
-   not completely clear on whether it will be useful to have all the cut profiles in a single SVG image, or in 
-   multiple images.  So I'm being flexible.
+* Model unit detection, MM, CM, INCHES...
 
+I haven't used the Shaper Origin at all yet - I've only had it a week and my basement is 40 &deg; F.  So I'm 
+not completely clear on whether it will be useful to have all the cut profiles in a single SVG image, or in 
+multiple images.  So I'm being flexible.
 
 ### Other possibilities
 
