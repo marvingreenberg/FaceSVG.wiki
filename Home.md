@@ -73,6 +73,11 @@ multiple images.  So I'm being flexible.
    Apparently the Shaper Origin does not support any attributes to specify depth of cut - for example for pocket cuts.
    Add blue test annotations on pocket faces to indicate the desired depth.
 
+* Automatic Dogbones for mortise slots
+   I came across a plugin for Fusion 360 that calculates and creates "dog bones" to allow mortise slots to be created
+   to allow for the router bit radius.  This could be done really simply by not worrying about modifying the Sketchup
+   model and just adding it to the generated SVG. 
+
 * Automatic inset
    In certain videos, it is recommended that some operations be done at slightly reduced (or increased) 
    dimensions, and then the Origin allows for small increments to be added.  So an option could be provided
