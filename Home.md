@@ -94,6 +94,15 @@ multiple images.  So I'm being flexible.
   be complicated issues to get this to work dependably, as a generated curve could be copied, intersected, 
   transformed.  Maintaining the metadata would be complicated.
 
+* Direct upload to MyHub
+  It should be relatively straightforward to upload generated SVG directly to Shaper MyHub.  May not be that worth it
+  since people would have to enter credentials into tool.  Simpler but still useful would be just an option
+  to open an embedded page to MyHub just to allow manual uploads.
+
+* SVG import into Sketchup
+  Really going far afield now, but it might be useful to be able to use Sketchup to take an existing Shaper file from
+  somewhere else and turn it into faces to be able to make a 3d model.
+
 * Open paths - line or path etching
    This is unclear.  SU does not provide any way to link or glue an open line segment to a face.  The equivalent 
    could easily be supported by using a thin pocket cut - rather than a line draw a thin inset formed by parallel 
