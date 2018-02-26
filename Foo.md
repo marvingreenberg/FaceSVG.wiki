@@ -1,4 +1,4 @@
 Image Link
 * Foo
 ## Bar
-![Settings menu](./Settings
+![Settings menu](./Settings.png)
