@@ -1,0 +1,61 @@
+### Overview
+
+This plugin adds a *context menu* for all operations.  This are available using a menu right-click.  The four operations provided by the plugin are under the **FaceSVG** submenu:
+
+![FaceSVG menu](./FaceSVG_Menu.png).
+
+The basic work-flow to use the plugin is to select individual faces representing the parts that will be cut, and doing [**Layout SVG Profile**](#layout-svg-profile).  After the desired SVG profiles have been created, they are then written into an SVG file with [**Write SVG Profiles**](#write-svg-profiles).  [**Settings**](#settings) can be used to control some elements of how the layout is done and sontrol some elements of how the _profile geometry_ elements are created.
+
+It is deliberately a two step process - first, laying out the faces followed by writing them to SVG.  The _profile geometry_ elements that are created represent what the SVG will look like.  But, importantly, they can be edited or reorganized to allow customizing how the generated SVG will appear, without requiring some _OTHER_ software tool.  Ideally, the **FaceSVG Plugin** can go straight from a model to SVG ready for use.  As mentioned elsewhere, this plugin is intended primarily for generated output suitable for use with the [Shaper Origin](https://www.shapertools.com) handheld CNC router (**SO**).
+
+Since this is a Sketchup _context menu_, it will only be displayed when _some_ element is selected or the mouse pointer is over some geometry element.  Not all the items will be available all the time.  See the discussion of the individual operations below.
+
+## Settings
+
+The **Settings** operation is always available.  This displays the **Settings** that control different elements of the plugin's operation.  A popup dialog is displayed with the available settings, with the current values.  <sup id="not_saved">[1](#f1)</sup>
+
+![Settings Menu](./Settings.png)
+
+* Layout Width
+
+The default for english units is 24".  This setting is used to control the layout of multiple elements into a rectangular grid.  As each face is selected and layed out, the faces are put into a horizontal row.  Assume you are using a piece of material, say, 30" wide, and that you are building some structure composed of a series of 12" wide shapes.  After two have been placed, the third - going past 36" - would be "off" the edge of your material.  Now, with the **SO**, we can re-place the design for a later cut, but it is convenient to simply start a new row.  Layout width provides for the ability to start a new row, when the layout width is reached.
+
+![Layout Rows](./LayoutRows.png)
+
+* Layout Spacing
+
+The default for english units is 0.5".  This is just the spacing between the different layed out face groups.  This allows for the space for the cut for the desired bit.
+
+* Pocket Depth (Max)
+
+The **FaceSVG plugin** generates SVG for the **SO** with areas intended to be cut out as _pocket cuts_ with a gray, area fill.  See the appropriate **SO** documentation.  It does this by detecting the faces connected to the selected surface face with the same orientation.  In most cases this is unambiguous, but for complicated models this may match faces that are unrelated.  **Pocket Depth (Max)** adds the additional constraint that the faces must be "nearby" -- within pocket depth.  The default, 0.75", represents the deepest pocket that is desired (and is is a reasonable maximum since most material will be less than this.)
+
+As a side note, setting this to *0.0* will effectively disable this pocket face detection, so that no gray fill areas will be generated.
+
+* Cut Depth
+
+The default is 0.25".  There isn't much point to this.  It adds an attribute *shaper:cutDepth* to _exterior_ paths when the SVG is generated.  This attribute is added by the _official_ plugin provided by [Shaper Tools](https://goo.gl/vDKbEF), so may be recognized by the **SO** for some purpose.  Currently it has no effect.
+
+* Corner Relief and Bit Diameter
+
+This is an advanced feature.  The motivation for this can be seen in the video from Shaper Tools.
+<iframe width="280" height="157" src="https://www.youtube.com/embed/uQG0n1YKKgE?start=10" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+Because the goal of the **FaceSVG plugin** is to provide SVG that can be used directly in the **SO** tool, being able to generate these corner relief details in the generated SVG is provided as an option.  By default, this option is set to **None** - no capability for corner relief is active.  The three options for corner relief are **Symmetric**, **Asymmetric**, and **Symmetric, Auto**.   Bit diameter is a parameter required for generating corner relief.   See [Corner Relief](#corner-relief) for an explanation of the capabilities for corner relief generation.
+
+## Reset Layout
+
+The **Reset Layout** operation is always available.  As each face is [layed out](#layout-svg-profile) a copy of the face and its related faces are generated on the _X Y_ plane (_mostly_) in the current model.  These faces represent the **SVG profile** that will be generated, in a Sketchup group named _SVG Profile Group_.  **Reset Layout** simply deletes this group, and resets internal layout information about where the next face will be layed out.  Simply deleting the group, or using *Edit->Undo* will do the same thing _except for resetting the internal layout information._  In the future, these will probably be made equivalent, and this operation may be removed.
+
+## Layout SVG Profile
+
+This is *step 1* of the two step process of actually generating SVG output from your Sketchup 3D model.  Simply select each face for which a cutting profile is desired.  Right clicking with the context menu will select the face under the mouse and display the context menu in a single operation.
+
+
+
+## Write SVG Profiles
+
+## Corner Relief
+
+
+<b id="f1">1</b> _Currently the settings are not saved between Sketchup sessions._ [↩](#not_saved)
