@@ -39,6 +39,8 @@ The default is 0.25".  There isn't much point to this.  It adds an attribute *sh
 * Corner Relief and Bit Diameter
 
 This is an advanced feature.  The motivation for this can be seen in the video from Shaper Tools.
+[![Corner Relief Video](./cornerrelief_youtube.png)](https://youtu.be/uQG0n1YKKgE?t=10s)
+
 <iframe width="280" height="157" src="https://www.youtube.com/embed/uQG0n1YKKgE?start=10" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 Because the goal of the **FaceSVG plugin** is to provide SVG that can be used directly in the **SO** tool, being able to generate these corner relief details in the generated SVG is provided as an option.  By default, this option is set to **None** - no capability for corner relief is active.  The three options for corner relief are **Symmetric**, **Asymmetric**, and **Symmetric, Auto**.   Bit diameter is a parameter required for generating corner relief.   See [Corner Relief](#corner-relief) for an explanation of the capabilities for corner relief generation.
