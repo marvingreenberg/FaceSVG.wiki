@@ -12,7 +12,7 @@ Since this is a Sketchup _context menu_, it will only be displayed when _some_ e
 
 ## Settings
 
-The **Settings** operation is always available.  This displays the **Settings** that control different elements of the plugin's operation.  A popup dialog is displayed with the available settings, with the current values.  <sup id="not_saved">[1](#f1)</sup>
+The **Settings** operation is always available.  This displays the **Settings** that control different elements of the plugin's operation.  A popup dialog is displayed with the available settings, with the current values.  <sup>[\[1\]](#footnotes)</sup>
 
 ![Settings Menu](./Settings.png)
 
@@ -57,5 +57,8 @@ This is *step 1* of the two step process of actually generating SVG output from 
 
 ## Corner Relief
 
+![Symmetric Corner Relief](./SymCornerRelief.gif)
 
-<b id="f1">1</b> _Currently the settings are not saved between Sketchup sessions._ [↩](#not_saved)
+### Footnotes
+
+<b>1</b> _Currently the settings are not saved between Sketchup sessions._ [↩](#settings)
