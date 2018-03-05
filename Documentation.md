@@ -76,7 +76,7 @@ This is the approach where a radius is added to remove extra material at a 45 de
 
 ![Symmetric Corner Relief](./SymCornerSingle.gif=400x400)
 
-If itis desired to apply the same corner relief to all the openings in a face, the face can be selected.
+If it is desired to apply the same corner relief to all the openings in a face, the face can be selected.
 
 ![Multiple Corner Relief](./SymCornerAllOnFace.gif=400x400)
 
