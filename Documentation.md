@@ -56,13 +56,13 @@ This is *step 1* of the two step process of actually generating SVG output from 
 
 When a face on a surface is selected, the face and all the related faces are copied onto the XY plane in the current model.  Pocket cuts are represented as faces at a depth below this plane.  Each face is created in its own group, and all the groups are in a single Sketchup group.  The faces in this group are converted into an SVG reperesentation as a separate step.  This allows these faces to be edited from within sketchup before conversion to SVG.  For example a rectagular cut representing a mortise slot could be edited from with Sketchup to include corner relief.
 
-![Layout SVG](./images/layoutsvg.gif=400x400)
+![Layout SVG](./images/layoutsvg.gif)
 
 ## Write SVG Profiles
 
 Once one or more faces have been generated into the _SVG Profile Group_, the *FaceSCG* context menu will include an operation to **Write SVG Profiles**.  Selecting this will display a dialog to specify the location to write the SVG file.
 
-![WriteSVG](./images/WriteSVG.gif=400x400)
+![WriteSVG](./images/WriteSVG.gif)
 
 ## Corner Relief
 
@@ -74,11 +74,11 @@ To generate a mortise opening for a rectangular shape, cutting profile must incl
 
 This is the approach where a radius is added to remove extra material at a 45 degree angle to each corner, symmetrically.  For symmetric relief, any edge on a interior path rectangle may be selected.  Selecting *Corner Relief* will then apply the modification to the selected rectangular opening.
 
-![Symmetric Corner Relief](./images/SymCornerSingle.gif=400x400)
+![Symmetric Corner Relief](./images/SymCornerSingle.gif)
 
 If it is desired to apply the same corner relief to all the openings in a face, the face can be selected.
 
-![Multiple Corner Relief](./images/SymCornerAllOnFace.gif=400x400)
+![Multiple Corner Relief](./images/SymCornerAllOnFace.gif)
 
 ### Footnotes
 
