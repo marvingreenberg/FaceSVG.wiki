@@ -39,7 +39,7 @@ The default is 0.25".  There isn't much point to this.  It adds an attribute *sh
 * Corner Relief and Bit Diameter
 
 This is an advanced feature.  The motivation for this can be seen in the video from Shaper Tools.
-[![Corner Relief Video](./cornerrelief_youtube.png)](https://youtu.be/uQG0n1YKKgE?t=10s)
+[![Corner Relief Video](./images/cornerrelief_youtube.png)](https://youtu.be/uQG0n1YKKgE?t=10s)
 
 Because the goal of the **FaceSVG plugin** is to provide SVG that can be used directly in the **SO** tool, being able to generate these corner relief details in the generated SVG is provided as an option.  By default, this option is set to **None** - no capability for corner relief is active.  The three options for corner relief are **Symmetric**, **Asymmetric**, and **Symmetric, Auto**.   Bit diameter is a parameter required for generating corner relief.   See [Corner Relief](#corner-relief) for an explanation of the capabilities for corner relief generation.
 
@@ -56,13 +56,13 @@ This is *step 1* of the two step process of actually generating SVG output from 
 
 When a face on a surface is selected, the face and all the related faces are copied onto the XY plane in the current model.  Pocket cuts are represented as faces at a depth below this plane.  Each face is created in its own group, and all the groups are in a single Sketchup group.  The faces in this group are converted into an SVG reperesentation as a separate step.  This allows these faces to be edited from within sketchup before conversion to SVG.  For example a rectagular cut representing a mortise slot could be edited from with Sketchup to include corner relief.
 
-![Layout SVG](./layoutsvg.gif=400x400)
+![Layout SVG](./images/layoutsvg.gif=400x400)
 
 ## Write SVG Profiles
 
 Once one or more faces have been generated into the _SVG Profile Group_, the *FaceSCG* context menu will include an operation to **Write SVG Profiles**.  Selecting this will display a dialog to specify the location to write the SVG file.
 
-![WriteSVG](./WriteSVG.gif=400x400)
+![WriteSVG](./images/WriteSVG.gif=400x400)
 
 ## Corner Relief
 
@@ -74,11 +74,11 @@ To generate a mortise opening for a rectangular shape, cutting profile must incl
 
 This is the approach where a radius is added to remove extra material at a 45 degree angle to each corner, symmetrically.  For symmetric relief, any edge on a interior path rectangle may be selected.  Selecting *Corner Relief* will then apply the modification to the selected rectangular opening.
 
-![Symmetric Corner Relief](./SymCornerSingle.gif=400x400)
+![Symmetric Corner Relief](./images/SymCornerSingle.gif=400x400)
 
 If it is desired to apply the same corner relief to all the openings in a face, the face can be selected.
 
-![Multiple Corner Relief](./SymCornerAllOnFace.gif=400x400)
+![Multiple Corner Relief](./images/SymCornerAllOnFace.gif=400x400)
 
 ### Footnotes
 
