@@ -60,13 +60,13 @@ When a face on a surface is selected, the face and all the related faces are cop
 
 ## Write SVG Profiles
 
-Once one or more faces have been generated into the _SVG Profile Group_, the *FaceSCG* context menu will include an operation to **Write SVG Profiles**.  Selecting this will display a dialog to specify the location to write the SVG file.
+Once one or more faces have been generated into the _SVG Profile Group_, the *FaceSVG* context menu will include an operation to **Write SVG Profiles**.  Selecting this will display a dialog to specify the location to write the SVG file.
 
 ![WriteSVG](./images/WriteSVG.gif)
 
 ## Corner Relief
 
-To generate a mortise opening for a rectangular shape, cutting profile must include a radius to remove extra material at the corner.  The **FacseSCG plugin** provides the capability to add these relief features to any desired rectangular openings.  The desired approach for corner relief is set using the **Settings** menu, and is disabled by default.
+To generate a mortise opening for a rectangular shape, cutting profile must include a radius to remove extra material at the corner.  The **FacseSVG plugin** provides the capability to add these relief features to any desired rectangular openings.  The desired approach for corner relief is set using the **Settings** menu, and is disabled by default.
 
 ![Relief Settings](./images/ReliefSettings.png)
 
@@ -79,6 +79,31 @@ This is the approach where a radius is added to remove extra material at a 45 de
 If it is desired to apply the same corner relief to all the openings in a face, the face can be selected.
 
 ![Multiple Corner Relief](./images/SymCornerAllOnFace.gif)
+
+
+###  Asymmetric Corner Relief
+
+_This is a little misnamed, but the idea is that the corner relief is only applied in one direction, to the opposite edges of the rectangle._  When applying corner relief with this setting active, an edge is selected and the corner relief is applied to the selected edge and its opposite.  As with the symmetric case, if the edge is not long enough the corner relief will not be applied.
+
+![Short Edge](./images/AsymmEdgeShort_01.gif)
+
+In this sample, simply selecting the longer edge will allow the corner relief to be applied.
+
+![Long Edge](./images/AsymmEdgeLong_01.gif)
+
+Alternatively, using the *Settings* panel to enter a different bit size allows the
+corner relief to be applied to the smaller edge.
+
+![Small Radius](./images/AsymmSmallerRadius_01.gif)
+
+### Automatic Corner Relief
+
+If *Symmetric Relief, auto* is enabled, corner relief will be automatically applied to the
+copied faces as each face is layed out into the _SVG Profile Group_.  Only automatic symmetric
+relief is supported, since it is unambiguous how it should be applied.  Usually, choosing _asymmetric_
+corner relief is more appropriate based on some detail of how the whole structure is assembled.
+For example, in the finished product some detail may cover one edge of the mortise opening, so
+putting the relief in that side is more aesthetically pleasing.
 
 ### Footnotes
 
