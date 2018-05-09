@@ -6,9 +6,15 @@ This plugin adds a *context menu* for all operations.  This are available using 
 
 The basic work-flow to use the plugin is to select individual faces representing the parts that will be cut, and doing [**Layout SVG Profile**](#layout-svg-profile).  After the desired SVG profiles have been created, they are then written into an SVG file with [**Write SVG Profiles**](#write-svg-profiles).  [**Settings**](#settings) can be used to control some elements of how the layout is done and control some elements of how the _profile geometry_ elements are created.
 
+    ❗️Note ❗️ Because the Layout SVG operation transforms face copies to the z=0 plane, if your model already has 
+    geometry in the z=0 plane, the result will cause unexpected intersections resulting in incorrect operation. This can be
+    avoided by moving all your model elements up, OR by ensuring that your model elements are in groups or components 
+    which prevents Sketchup from generating intersections. 
+
 It is deliberately a two step process - first, laying out the faces followed by writing them to SVG.  The _profile geometry_ elements that are created represent what the SVG will look like.  But, importantly, they can be edited or reorganized to allow customizing how the generated SVG will appear, without requiring some _OTHER_ software tool.  Ideally, the **FaceSVG Plugin** can go straight from a model to SVG ready for use.  As mentioned elsewhere, this plugin is intended primarily for generated output suitable for use with the [Shaper Origin](https://www.shapertools.com) handheld CNC router (**SO**).
 
 Since this is a Sketchup _context menu_, it will only be displayed when _some_ element is selected or the mouse pointer is over some geometry element.  Not all the items will be available all the time.  See the discussion of the individual operations below.
+
 
 ## Settings
 
