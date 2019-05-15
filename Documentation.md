@@ -1,5 +1,7 @@
 ### Overview
 
+See [Releases](https://github.com/marvingreenberg/FaceSVG/releases) for release history.
+
 This plugin adds a *context menu* for all operations.  This are available using a menu right-click.  The four operations provided by the plugin are under the **FaceSVG** submenu:
 
 ![FaceSVG menu](./images/FaceSVG_Menu.png).
