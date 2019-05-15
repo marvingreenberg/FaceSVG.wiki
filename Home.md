@@ -6,6 +6,10 @@ Shaper support has provided a basic plugin for SVG output from a different tool,
 
 ### Latest Release
 
+#### [v2.2.2](https://github.com/marvingreenberg/FaceSVG/releases)
+
+* Minor fixes for certain kinds of pocket cuts, and for hexagonal and other polygonal shapes.
+
 #### [v2.2.0](https://github.com/marvingreenberg/FaceSVG/releases)
 
 * Support for pocket cuts
