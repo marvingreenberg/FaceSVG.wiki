@@ -1,6 +1,6 @@
 ### Overview
 
-See [Releases](https://github.com/marvingreenberg/FaceSVG/releases) for release history.
+See [Releases](https://github.com/marvingreenberg/FaceSVG/releases) for release history.  The latest release is 3.0.0
 
 This plugin adds a *context menu* for all operations.  This are available using a menu right-click.  The four operations provided by the plugin are under the **FaceSVG** submenu:
 
